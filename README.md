@@ -24,7 +24,7 @@
 
 ## About Me
 
-I'm a **B.Tech student in Artificial Intelligence and Data Science** at Stanley College of Engineering and Technology for Women, Hyderabad (Batch 2023–2027, CGPA 9.0/10). I'm actively looking for internships and entry-level roles across **AI, data engineering, and software development** — and I like to learn by building.
+I'm a **B.Tech student in Artificial Intelligence and Data Science** at Stanley College of Engineering and Technology for Women, Hyderabad (Batch 2023–2027). I'm actively looking for internships and entry-level roles across **AI, data engineering, and software development** — and I like to learn by building.
 
 **What I do:**
 - Build full-stack applications end to end — frontend, backend, and the data layer in between
@@ -36,7 +36,7 @@ I'm a **B.Tech student in Artificial Intelligence and Data Science** at Stanley 
 
 ## Featured Projects
 
-<details>
+<details open>
 <summary><b>ShopSphere — Full-Stack E-Commerce Application</b></summary>
 
 **What I Built:**
@@ -45,59 +45,78 @@ I'm a **B.Tech student in Artificial Intelligence and Data Science** at Stanley 
 - Six distinct payment method UIs: UPI, card, net banking, wallets, EMI, and COD
 - Containerized the stack with Docker Compose for consistent local development
 
-**Technologies:** React · Vite · Flask · FastAPI · PostgreSQL · Supabase · Docker Compose
+**Technologies:** Python · React · Vite · Flask · FastAPI · PostgreSQL · Supabase · Docker Compose
+
+🔗 [github.com/harinitallapalli/shopsphere](https://github.com/harinitallapalli/shopsphere)
 
 </details>
 
 <details>
-<summary><b>OmniFactory OS / SynapseX — Edge AI for Smart Manufacturing (Hackathon)</b></summary>
+<summary><b>Mind-Breaks — AI-Powered Microbreak Platform</b></summary>
 
-**What I Built:**
-- A hackathon project exploring Edge AI applied to smart manufacturing
-- Put together a full 14-slide technical presentation with a dark tech aesthetic (built programmatically with pptxgenjs)
+An AI-powered microbreak platform that uses mood detection and intelligent recommendations to reduce burnout and boost workplace well-being.
 
-**Technologies:** Edge AI · pptxgenjs
+**Technologies:** TypeScript
 
-</details>
-
-<details>
-<summary><b>Brain Tumor Detection System</b></summary>
-
-**What I Built:**
-- An interactive React-based demo for a CNN-based brain tumor detection pipeline
-- Streamlit-style UI for walking through the detection flow
-
-**Technologies:** React · CNN · Machine Learning
+🔗 [github.com/harinitallapalli/Mind-Breaks](https://github.com/harinitallapalli/Mind-Breaks)
 
 </details>
 
 <details>
-<summary><b>Travel Concierge Agent</b></summary>
+<summary><b>Foodlink-Relay — Connecting Food Donors and NGOs</b></summary>
 
-An AI-assisted travel planning project — part of my ongoing project portfolio.
+A React-based web app connecting food donors and NGOs.
 
-</details>
+**Technologies:** TypeScript · React
 
-<details>
-<summary><b>Certificate Authentication System</b></summary>
-
-A blockchain-based system for verifying and authenticating certificates.
+🔗 [github.com/harinitallapalli/Foodlink-Relay](https://github.com/harinitallapalli/Foodlink-Relay)
 
 </details>
 
 <details>
-<summary><b>FoodLink Relay</b></summary>
+<summary><b>Travel-Concierge-Agent</b></summary>
 
-A project focused on connecting surplus food with people who need it — part of my project portfolio.
+Shows the planning of your trip — an AI-assisted travel planning project.
+
+**Technologies:** Python
+
+🔗 [github.com/harinitallapalli/travel-concierge-agent](https://github.com/harinitallapalli/travel-concierge-agent)
 
 </details>
 
 <details>
-<summary><b>Swiggy Data Analysis</b></summary>
+<summary><b>Certificate-Auth-System</b></summary>
 
-Exploratory data analysis project digging into Swiggy order/restaurant data for patterns and insights.
+A system for verifying and authenticating certificates.
+
+**Technologies:** Python
+
+🔗 [github.com/harinitallapalli/certificate-auth-system](https://github.com/harinitallapalli/certificate-auth-system)
 
 </details>
+
+<details>
+<summary><b>READ4ME</b></summary>
+
+Converts text to speech.
+
+**Technologies:** Python
+
+🔗 [github.com/harinitallapalli/READ4ME](https://github.com/harinitallapalli/READ4ME)
+
+</details>
+
+### More on GitHub
+
+| Repo | Language |
+|---|---|
+| [Mini-Project](https://github.com/harinitallapalli/Mini-Project) | TypeScript |
+| [SentinelStream](https://github.com/harinitallapalli/SentinelStream) | JavaScript |
+| [ignite-eye-monitor](https://github.com/harinitallapalli/ignite-eye-monitor) | TypeScript |
+| [my-portfolio](https://github.com/harinitallapalli/my-portfolio) | TypeScript |
+| [FireDetection](https://github.com/harinitallapalli/FireDetection) | — |
+| [primetrade-trader-sentiment-analysis](https://github.com/harinitallapalli/primetrade-trader-sentiment-analysis) | Jupyter Notebook |
+| [holistic-hub-frontend](https://github.com/harinitallapalli/holistic-hub-frontend) | TypeScript |
 
 ---
 
@@ -123,6 +142,8 @@ Shortlisted as part of Team BinaryBits.
 
 <div align="left">
   <img src="https://skillicons.dev/icons?i=react" height="50" alt="react logo" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=typescript" height="50" alt="typescript logo" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=javascript" height="50" alt="javascript logo" />
   <img width="12" />
