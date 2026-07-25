@@ -18,13 +18,16 @@
   <a href="https://vision-unfolded-craft.vercel.app/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Portfolio&logo=firefox&label=&color=FF7139&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="portfolio logo" />
   </a>
+  <a href="mailto:harinitallapalli@gmail.com">
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo" />
+  </a>
 </div>
 
 ---
 
 ## About Me
 
-I'm a **B.Tech student in Artificial Intelligence and Data Science** at Stanley College of Engineering and Technology for Women, Hyderabad (Batch 2023–2027). I'm actively looking for internships and entry-level roles across **AI, data engineering, and software development** — and I like to learn by building.
+I'm a **B.Tech student in Artificial Intelligence and Data Science** at Stanley College of Engineering and Technology for Women, Hyderabad (Batch 2023–2027, CGPA 9.0/10). I'm actively looking for internships and entry-level roles across **AI, data engineering, and software development** — and I like to learn by building.
 
 **What I do:**
 - Build full-stack applications end to end — frontend, backend, and the data layer in between
@@ -114,7 +117,6 @@ Converts text to speech.
 | [SentinelStream](https://github.com/harinitallapalli/SentinelStream) | JavaScript |
 | [ignite-eye-monitor](https://github.com/harinitallapalli/ignite-eye-monitor) | TypeScript |
 | [my-portfolio](https://github.com/harinitallapalli/my-portfolio) | TypeScript |
-| [FireDetection](https://github.com/harinitallapalli/FireDetection) | — |
 | [primetrade-trader-sentiment-analysis](https://github.com/harinitallapalli/primetrade-trader-sentiment-analysis) | Jupyter Notebook |
 | [holistic-hub-frontend](https://github.com/harinitallapalli/holistic-hub-frontend) | TypeScript |
 
@@ -222,7 +224,7 @@ If you're building something interesting and think I could contribute, I'd love 
 
 ## Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harini-tallapalli/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harini-tallapalli-43316a33a)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harinitallapalli)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white)](https://vision-unfolded-craft.vercel.app/)
 
