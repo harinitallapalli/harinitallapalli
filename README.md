@@ -27,7 +27,7 @@
 
 ## About Me
 
-I'm a **B.Tech student in Artificial Intelligence and Data Science** at Stanley College of Engineering and Technology for Women, Hyderabad (Batch 2023–2027). I'm actively looking for internships and entry-level roles across **AI, data engineering, and software development** — and I like to learn by building.
+I'm a **B.Tech student in Artificial Intelligence and Data Science** at Stanley College of Engineering and Technology for Women, Hyderabad (Batch 2023–2027, CGPA 9.0/10). I'm actively looking for internships and entry-level roles across **AI, data engineering, and software development** — and I like to learn by building.
 
 **What I do:**
 - Build full-stack applications end to end — frontend, backend, and the data layer in between
@@ -117,6 +117,7 @@ Converts text to speech.
 | [SentinelStream](https://github.com/harinitallapalli/SentinelStream) | JavaScript |
 | [ignite-eye-monitor](https://github.com/harinitallapalli/ignite-eye-monitor) | TypeScript |
 | [my-portfolio](https://github.com/harinitallapalli/my-portfolio) | TypeScript |
+| [FireDetection](https://github.com/harinitallapalli/FireDetection) | — |
 | [primetrade-trader-sentiment-analysis](https://github.com/harinitallapalli/primetrade-trader-sentiment-analysis) | Jupyter Notebook |
 | [holistic-hub-frontend](https://github.com/harinitallapalli/holistic-hub-frontend) | TypeScript |
 
@@ -208,7 +209,54 @@ Shortlisted as part of Team BinaryBits.
 
 ---
 
+## What My Repos Say About How I Work
+
+- **I ship across the stack, not just one layer** — ShopSphere pairs a React frontend with a Flask auth service and FastAPI microservices; Foodlink-Relay and Mind-Breaks are React/TypeScript apps; READ4ME, Travel-Concierge-Agent, and Certificate-Auth-System are Python-driven backends and tools.
+- **I build for real, specific problems** — a system to verify certificates, an app connecting food donors to NGOs, a text-to-speech tool, a trip-planning agent, an e-commerce platform with six different payment method UIs. Each repo solves something concrete, not a toy demo.
+- **I work with data, not just interfaces** — `primetrade-trader-sentiment-analysis` is a Jupyter Notebook project analyzing trader sentiment; `FireDetection` and `ignite-eye-monitor` point toward monitoring/detection systems.
+- **I'm comfortable picking up new tools** — my repos span Python, TypeScript, JavaScript, and Jupyter Notebooks, plus Docker for containerizing ShopSphere.
+
+---
+
+## Areas I'm Building In
+
+- **AI-assisted tools** — Mind-Breaks (mood-aware recommendations), Travel-Concierge-Agent (AI trip planning)
+- **Full-stack product engineering** — ShopSphere (e-commerce with a multi-service backend), Foodlink-Relay, holistic-hub-frontend
+- **Data & sentiment analysis** — primetrade-trader-sentiment-analysis
+- **Detection & monitoring systems** — FireDetection, SentinelStream, ignite-eye-monitor
+- **Accessibility & verification tools** — READ4ME (text-to-speech), Certificate-Auth-System
+
+---
+
+## Open To Discussing
+
+- Full-Stack Engineering — the same React/TypeScript-to-Python/FastAPI patterns I used in ShopSphere
+- AI-assisted application design — as explored in Mind-Breaks and Travel-Concierge-Agent
+- Data analysis and sentiment/NLP work — building on primetrade-trader-sentiment-analysis
+- Internship and entry-level opportunities in AI, data engineering, or software development
+
+---
+
+## Where I'm Headed
+
+I'm a B.Tech student (Batch 2023–2027) actively looking for my first internship or entry-level role. Between coursework, internships at Codec Technologies, VaultofCodes, and Microsoft/Edunet Foundation, and a steady stream of personal projects, I'm building toward being someone who can take a problem from idea to working, deployed system — and I want to do that on a real team next.
+
+---
+
+## Key Stats
+
+| Metric | Count |
+|--------|-------|
+| **Public Repos** | 13 (plus 2 private) |
+| **Languages Used** | Python, TypeScript, JavaScript, Jupyter Notebook, HTML, Dockerfile |
+| **Domains Covered** | E-Commerce · AI Agents · Wellness · Data Analysis · Detection Systems · Accessibility |
+| **Status** | B.Tech AI & Data Science student, Batch 2023–2027, CGPA 9.0/10 |
+| **Certifications** | 4+ across Cloud, AI, and Developer Tracks |
+
+---
+
 ## What I'm Looking For
+
 
 I'm open to internships and entry-level roles in:
 
