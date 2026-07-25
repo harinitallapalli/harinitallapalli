@@ -117,7 +117,6 @@ Converts text to speech.
 | [SentinelStream](https://github.com/harinitallapalli/SentinelStream) | JavaScript |
 | [ignite-eye-monitor](https://github.com/harinitallapalli/ignite-eye-monitor) | TypeScript |
 | [my-portfolio](https://github.com/harinitallapalli/my-portfolio) | TypeScript |
-| [FireDetection](https://github.com/harinitallapalli/FireDetection) | — |
 | [primetrade-trader-sentiment-analysis](https://github.com/harinitallapalli/primetrade-trader-sentiment-analysis) | Jupyter Notebook |
 | [holistic-hub-frontend](https://github.com/harinitallapalli/holistic-hub-frontend) | TypeScript |
 
