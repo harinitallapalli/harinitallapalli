@@ -1,115 +1,99 @@
-# Hi, I'm Harini Tallapalli 👋
-
-**AI & Data Science Student | Full-Stack Developer | Fresher exploring AI, Data Engineering & Software Development**
-
-*Building intelligent, practical systems while learning the craft of software engineering — one project at a time.*
-
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=harinitallapalli&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:8e2de2&height=200&section=header&text=Harini%20Tallapalli&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Data%20Science%20%7C%20Full-Stack%20Developer%20%7C%20Building%20Real%20Things&descAlignY=55&descSize=18" width="100%"/>
+
+<a href="https://linkedin.com/in/harini-tallapalli-43316a33a" target="_blank"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="32" /></a>
+<a href="https://github.com/harinitallapalli" target="_blank"><img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=181717&logoColor=white&labelColor=&style=for-the-badge" height="32" /></a>
+<a href="https://vision-unfolded-craft.vercel.app/" target="_blank"><img src="https://img.shields.io/static/v1?message=Portfolio&logo=firefox&label=&color=FF7139&logoColor=white&labelColor=&style=for-the-badge" height="32" /></a>
+<a href="mailto:harinitallapalli@gmail.com"><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="32" /></a>
+
+<img src="https://komarev.com/ghpvc/?username=harinitallapalli&label=Profile%20Views&color=8e2de2&style=for-the-badge" alt="Profile Views" />
+
 </div>
 
-<div align="center">
-  <a href="https://linkedin.com/in/harini-tallapalli-43316a33a" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" />
-  </a>
-  <a href="https://github.com/harinitallapalli" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=181717&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="github logo" />
-  </a>
-  <a href="https://vision-unfolded-craft.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Portfolio&logo=firefox&label=&color=FF7139&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="portfolio logo" />
-  </a>
-  <a href="mailto:harinitallapalli@gmail.com">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo" />
-  </a>
-</div>
+<br/>
 
----
+## ⚡ About Me
 
-## About Me
+```yaml
+name: Harini Tallapalli
+role: B.Tech Student — Artificial Intelligence & Data Science
+college: Stanley College of Engineering and Technology for Women, Hyderabad
+batch: "2023 – 2027"
+cgpa: 9.0 / 10
+status: "Open to internships & entry-level roles → AI / Data Engineering / Software Development"
+currently: "Shipping side projects across AI, full-stack, and data"
+```
 
-I'm a **B.Tech student in Artificial Intelligence and Data Science** at Stanley College of Engineering and Technology for Women, Hyderabad (Batch 2023–2027, CGPA 9.0/10). I'm actively looking for internships and entry-level roles across **AI, data engineering, and software development** — and I like to learn by building.
+- 🔭 Building full-stack apps end to end — frontend, backend, and the data layer in between
+- 🤖 Exploring AI/ML pipelines, from model demos to hackathon builds
+- 📊 Turning raw datasets into insight through analysis and visualization
+- 🌱 Always picking up something new — every repo is a reason to learn a tool
 
-**What I do:**
-- Build full-stack applications end to end — frontend, backend, and the data layer in between
-- Work with AI/ML pipelines, from model demos to applied hackathon projects
-- Explore data analysis and visualization to turn raw datasets into insight
-- Keep shipping — every project is a chance to pick up a new tool or pattern
+<br/>
 
----
+## 🚀 Featured Builds
 
-## Featured Projects
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<details open>
-<summary><b>ShopSphere — Full-Stack E-Commerce Application</b></summary>
+### 🛍️ [ShopSphere](https://github.com/harinitallapalli/shopsphere)
+Full-stack e-commerce platform — React + Vite frontend, Flask auth service, FastAPI microservices, Supabase/PostgreSQL backend. Six payment UIs (UPI, card, net banking, wallets, EMI, COD), containerized with Docker Compose.
 
-**What I Built:**
-- A full-stack e-commerce platform with a React + Vite frontend, a Flask authentication service, and FastAPI microservices on the backend
-- Supabase/PostgreSQL as the data layer
-- Six distinct payment method UIs: UPI, card, net banking, wallets, EMI, and COD
-- Containerized the stack with Docker Compose for consistent local development
+`Python` `React` `FastAPI` `Flask` `PostgreSQL` `Docker`
 
-**Technologies:** Python · React · Vite · Flask · FastAPI · PostgreSQL · Supabase · Docker Compose
+</td>
+<td width="50%" valign="top">
 
-🔗 [github.com/harinitallapalli/shopsphere](https://github.com/harinitallapalli/shopsphere)
+### 🧘 [Mind-Breaks](https://github.com/harinitallapalli/Mind-Breaks)
+AI-powered microbreak platform using mood detection and intelligent recommendations to reduce burnout and boost workplace well-being.
 
-</details>
+`TypeScript`
 
-<details>
-<summary><b>Mind-Breaks — AI-Powered Microbreak Platform</b></summary>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-An AI-powered microbreak platform that uses mood detection and intelligent recommendations to reduce burnout and boost workplace well-being.
+### 🍲 [Foodlink-Relay](https://github.com/harinitallapalli/Foodlink-Relay)
+React-based web app connecting food donors and NGOs.
 
-**Technologies:** TypeScript
+`TypeScript` `React`
 
-🔗 [github.com/harinitallapalli/Mind-Breaks](https://github.com/harinitallapalli/Mind-Breaks)
+</td>
+<td width="50%" valign="top">
 
-</details>
+### ✈️ [Travel-Concierge-Agent](https://github.com/harinitallapalli/travel-concierge-agent)
+Shows the planning of your trip — an AI-assisted travel planning agent.
 
-<details>
-<summary><b>Foodlink-Relay — Connecting Food Donors and NGOs</b></summary>
+`Python`
 
-A React-based web app connecting food donors and NGOs.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Technologies:** TypeScript · React
-
-🔗 [github.com/harinitallapalli/Foodlink-Relay](https://github.com/harinitallapalli/Foodlink-Relay)
-
-</details>
-
-<details>
-<summary><b>Travel-Concierge-Agent</b></summary>
-
-Shows the planning of your trip — an AI-assisted travel planning project.
-
-**Technologies:** Python
-
-🔗 [github.com/harinitallapalli/travel-concierge-agent](https://github.com/harinitallapalli/travel-concierge-agent)
-
-</details>
-
-<details>
-<summary><b>Certificate-Auth-System</b></summary>
-
+### 🔐 [Certificate-Auth-System](https://github.com/harinitallapalli/certificate-auth-system)
 A system for verifying and authenticating certificates.
 
-**Technologies:** Python
+`Python`
 
-🔗 [github.com/harinitallapalli/certificate-auth-system](https://github.com/harinitallapalli/certificate-auth-system)
+</td>
+<td width="50%" valign="top">
 
-</details>
-
-<details>
-<summary><b>READ4ME</b></summary>
-
+### 🔊 [READ4ME](https://github.com/harinitallapalli/READ4ME)
 Converts text to speech.
 
-**Technologies:** Python
+`Python`
 
-🔗 [github.com/harinitallapalli/READ4ME](https://github.com/harinitallapalli/READ4ME)
+</td>
+</tr>
+</table>
 
-</details>
-
-### More on GitHub
+<details>
+<summary><b>📂 More repositories</b></summary>
+<br/>
 
 | Repo | Language |
 |---|---|
@@ -120,116 +104,86 @@ Converts text to speech.
 | [primetrade-trader-sentiment-analysis](https://github.com/harinitallapalli/primetrade-trader-sentiment-analysis) | Jupyter Notebook |
 | [holistic-hub-frontend](https://github.com/harinitallapalli/holistic-hub-frontend) | TypeScript |
 
----
+</details>
 
-## Experience
+<br/>
 
-### AI Intern — Codec Technologies
-Worked on applied AI tasks as part of the internship program.
+## 💼 Experience
 
-### Python Intern — VaultofCodes
-Hands-on Python development internship.
+<table>
+<tr><td>🤖</td><td><b>AI Intern</b> — Codec Technologies<br/>Worked on applied AI tasks as part of the internship program.</td></tr>
+<tr><td>🐍</td><td><b>Python Intern</b> — VaultofCodes<br/>Hands-on Python development internship.</td></tr>
+<tr><td>☁️</td><td><b>AI Intern (Azure)</b> — Microsoft / Edunet Foundation<br/>Applied AI on Microsoft Azure, part of the Microsoft/AICTE-backed program.</td></tr>
+<tr><td>🏆</td><td><b>Smart India Hackathon 2025</b> — Team BinaryBits<br/>Shortlisted as part of Team BinaryBits.</td></tr>
+</table>
 
-### AI Intern (Azure) — Microsoft / Edunet Foundation
-Applied AI on Microsoft Azure as part of the Microsoft/AICTE-backed program.
+<br/>
 
-### Smart India Hackathon 2025 — Team BinaryBits
-Shortlisted as part of Team BinaryBits.
-
----
-
-## Tech Stack & Languages
-
-### Frontend
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=react" height="50" alt="react logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=typescript" height="50" alt="typescript logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=javascript" height="50" alt="javascript logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=html" height="50" alt="html logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=css" height="50" alt="css logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vite" height="50" alt="vite logo" />
-</div>
-
-### Backend & Programming
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=python" height="50" alt="python logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=flask" height="50" alt="flask logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=fastapi" height="50" alt="fastapi logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nodejs" height="50" alt="nodejs logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="50" alt="git logo" />
-</div>
-
-### AI, Data & Databases
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=tensorflow" height="50" alt="tensorflow logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="50" alt="pandas logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=postgresql" height="50" alt="postgresql logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=supabase" height="50" alt="supabase logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=docker" height="50" alt="docker logo" />
-</div>
-
----
-
-## Certifications
-
-![Microsoft/AICTE AI Azure](https://img.shields.io/badge/Microsoft%2FAICTE-AI%20Azure-0078D4?style=flat-square)
-![Simplilearn Generative AI](https://img.shields.io/badge/Simplilearn-Generative%20AI-00B4AB?style=flat-square)
-![Forage Data Analytics](https://img.shields.io/badge/Forage-Data%20Analytics-6C63FF?style=flat-square)
-![HackerRank](https://img.shields.io/badge/HackerRank-Certified-2EC866?style=flat-square)
-
----
-
-## GitHub Analytics & Statistics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=harinitallapalli&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117" alt="GitHub Stats" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harinitallapalli&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top Languages" height="180" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=harinitallapalli&theme=github-dark&hide_border=true&background=0d1117" alt="GitHub Streak" height="180" />
-</div>
-
----
-
-## What I'm Looking For
-
-I'm open to internships and entry-level roles in:
-
-- AI/ML Engineering
-- Data Engineering & Analytics
-- Full-Stack Software Development
-
-If you're building something interesting and think I could contribute, I'd love to connect!
-
----
+## 🛠️ Tech Stack
 
 <div align="center">
 
-## Connect With Me
+**Frontend**
+<br/>
+<img src="https://skillicons.dev/icons?i=react,typescript,javascript,html,css,vite" height="45"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harini-tallapalli-43316a33a)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harinitallapalli)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white)](https://vision-unfolded-craft.vercel.app/)
+**Backend & Tools**
+<br/>
+<img src="https://skillicons.dev/icons?i=python,flask,fastapi,nodejs,git,docker" height="45"/>
 
-<img src="https://komarev.com/ghpvc/?username=harinitallapalli&color=blueviolet&style=flat-square" alt="Profile Views" />
+**AI, Data & Databases**
+<br/>
+<img src="https://skillicons.dev/icons?i=tensorflow,postgresql,supabase" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="45"/>
 
-*Always learning, always building*
+</div>
 
+<br/>
+
+## 🎓 Certifications
+
+<div align="center">
+
+![Microsoft/AICTE AI Azure](https://img.shields.io/badge/Microsoft%2FAICTE-AI%20Azure-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![Simplilearn Generative AI](https://img.shields.io/badge/Simplilearn-Generative%20AI-00B4AB?style=for-the-badge)
+![Forage Data Analytics](https://img.shields.io/badge/Forage-Data%20Analytics-6C63FF?style=for-the-badge)
+![HackerRank](https://img.shields.io/badge/HackerRank-Certified-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)
+
+</div>
+
+<br/>
+
+## 📊 GitHub Stats
+
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=harinitallapalli&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=8e2de2&icon_color=0e75b6" alt="GitHub Stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harinitallapalli&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=8e2de2" alt="Top Languages" height="165" />
+</div>
+
+<div align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=harinitallapalli&theme=radical&hide_border=true&background=0d1117&ring=8e2de2&fire=0e75b6" alt="GitHub Streak" height="165" />
+</div>
+
+<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=harinitallapalli&theme=react-dark&hide_border=true&bg_color=0d1117&color=8e2de2&line=0e75b6&point=ffffff" width="90%"/>
+</div>
+
+> **Note:** If the stat cards above show as broken images, it's usually the free `vercel.app` hosting sleeping or rate-limiting — refresh the page on GitHub after a minute, or star the [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) repo to help keep it awake. They render correctly once this file is live at `github.com/harinitallapalli/harinitallapalli`.
+
+<br/>
+
+## 🎯 What I'm Looking For
+
+<div align="center">
+
+`AI / ML Engineering` • `Data Engineering & Analytics` • `Full-Stack Development`
+
+**If you're building something interesting, I'd love to connect.**
+
+</div>
+
+<br/>
+
+<div align="center">
+<i>Always learning, always building 🚀</i>
 </div>
