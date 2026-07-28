@@ -27,7 +27,7 @@
 
 ## About Me
 
-I'm a **B.Tech student in Artificial Intelligence and Data Science** at Stanley College of Engineering and Technology for Women, Hyderabad (Batch 2023–2027, CGPA 9.0/10). I'm actively looking for internships and entry-level roles across **AI, data engineering, and software development** — and I like to learn by building.
+I'm a **B.Tech student in Artificial Intelligence and Data Science** at Stanley College of Engineering and Technology for Women, Hyderabad (Batch 2023–2027). I'm actively looking for internships and entry-level roles across **AI, data engineering, and software development** — and I like to learn by building.
 
 **What I do:**
 - Build full-stack applications end to end — frontend, backend, and the data layer in between
