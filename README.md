@@ -113,11 +113,10 @@ Converts text to speech.
 
 | Repo | Language |
 |---|---|
-| [Mini-Project](https://github.com/harinitallapalli/Mini-Project) | TypeScript |
-| [Foodlink-Relay](https://github.com/harinitallapalli/Foodlink-Relay) | TypeScript |
+| [Mini-Project](https://github.com/harinitallapalli/Mini-Project) | TypeScript,Python,SQL |
 | [ignite-eye-monitor](https://github.com/harinitallapalli/ignite-eye-monitor) | TypeScript |
-| [my-portfolio](https://github.com/harinitallapalli/my-portfolio) | TypeScript |
-| [FireDetection](https://github.com/harinitallapalli/FireDetection) | — |
+| [my-portfolio](https://github.com/harinitallapalli/my-portfolio) | TypeScript, HTML|
+| [FireDetection](https://github.com/harinitallapalli/FireDetection) | Python, SQL|
 
 ---
 
