@@ -53,29 +53,6 @@ I'm a **B.Tech student in Artificial Intelligence and Data Science** at Stanley 
 🔗 [github.com/harinitallapalli/shopsphere](https://github.com/harinitallapalli/shopsphere)
 
 </details>
-
-<details>
-<summary><b>Mind-Breaks — AI-Powered Microbreak Platform</b></summary>
-
-An AI-powered microbreak platform that uses mood detection and intelligent recommendations to reduce burnout and boost workplace well-being.
-
-**Technologies:** TypeScript
-
-🔗 [github.com/harinitallapalli/Mind-Breaks](https://github.com/harinitallapalli/Mind-Breaks)
-
-</details>
-
-<details>
-<summary><b>Foodlink-Relay — Connecting Food Donors and NGOs</b></summary>
-
-A React-based web app connecting food donors and NGOs.
-
-**Technologies:** TypeScript · React
-
-🔗 [github.com/harinitallapalli/Foodlink-Relay](https://github.com/harinitallapalli/Foodlink-Relay)
-
-</details>
-
 <details>
 <summary><b>Travel-Concierge-Agent</b></summary>
 
